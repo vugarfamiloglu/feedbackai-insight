@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Node / client build
+client/node_modules/
+client/dist/
+
+# local data & db
+data/
+
+# env & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# misc
+.DS_Store
+Thumbs.db
+.playwright-mcp/

@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
+# Optional ML enhancements (the app runs without them via a built-in analyzer):
+#   pip install nltk          # better tokenization + keyword extraction
+#   pip install tensorflow    # neural sentiment model (see app/ml.py)
